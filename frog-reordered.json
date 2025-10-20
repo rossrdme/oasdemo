@@ -29,7 +29,7 @@
   "paths": {
     "/leapToServer": {
       "post": {
-        "summary": "Leap to a server domain.",
+        "summary": "Leap to a server domain. 🐸🐸🐸🐸",
         "description": "Allows you to leap to the chosen server domain",
         "requestBody": {
           "required": true,
